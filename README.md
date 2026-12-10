@@ -11,7 +11,7 @@
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-HistGradientBoosting-F7931E?logo=scikitlearn&logoColor=white)
 ![MadGraph](https://img.shields.io/badge/MadGraph5__aMC-2.7.3-informational)
 
-<img src="docs/fig_schematic.jpg" alt="Schematic: three couplings, six components, one allowed region" width="95%">
+<img src="fig_schematic.jpg" alt="Schematic: three couplings, six components, one allowed region" width="95%">
 
 <sub>**Fig. 1** · Acts I–II are schematic (curve shapes are illustrative, not results). Act III shows the fit results at m<sub>a</sub> = 50 GeV, f<sub>a</sub> = 3 TeV, 3000 fb<sup>−1</sup>, with the BDT gains for all three masses.</sub>
 
@@ -62,7 +62,7 @@ flowchart LR
 ## 📊 Results at a glance
 
 <div align="center">
-<img src="docs/fig_main.jpg" alt="Allowed regions and existing limits on g_aγγ versus the benchmarks" width="85%">
+<img src="fig_main.jpg" alt="Allowed regions and existing limits on g_aγγ versus the benchmarks" width="85%">
 </div>
 
 <sub>**Fig. 2** · **(a)** 95 % C.L. allowed regions for m<sub>a</sub> = 50 GeV, f<sub>a</sub> = 3 TeV, 3000 fb<sup>−1</sup> (Asimov data). **(b)** Existing photon, gluon-fusion and top limits on g<sub>aγγ</sub> = 4/f<sub>a</sub> against the benchmarks, with the 95 % C.L. reach of the fit (m<sub>a</sub> = 25, 50, 100 GeV).</sub>
@@ -82,7 +82,7 @@ All numbers are for 3000 fb<sup>−1</sup> at √s = 14 TeV, Asimov data, C<sub>
 - **BDT vs cuts:** the gain comes from a smaller background at an almost unchanged signal yield (see below).
 
 <div align="center">
-<img src="docs/fig_bdt_vs_cuts.jpg" alt="Asimov significance of the BDT and of the cut-based selection at the 15 coupling points" width="60%">
+<img src="fig_bdt_vs_cuts.jpg" alt="Asimov significance of the BDT and of the cut-based selection at the 15 coupling points" width="60%">
 </div>
 
 ### Comparison with existing limits (Fig. 2b)
@@ -283,7 +283,6 @@ $$w=\sigma\,L\,\Big(\frac{1\,\text{TeV}}{f_a}\Big)^2\frac{1}{N_\text{gen}},\qqua
 
 ```text
 .
-├── docs/                    # figures used in this README
 ├── simulation/              # MadGraph scripts: signal (tbja_delphes.mg5) and 4 backgrounds (bg_*.mg5)
 ├── notebooks/               # analysis notebooks (see run order below)
 ├── tables_new/              # bounds_curves_ma{25,50,100}.json written by the fit notebooks
