@@ -391,6 +391,16 @@ Prior work this analysis extends:
   eprint  = {2404.14833},
   archivePrefix = {arXiv}
 }
+
+@article{Cheung:2026fus,
+    author = "Cheung, Kingman and Ouseph, C. J.",
+    title = "{Disentangling interference among ALP operators at the LHC with machine learning}",
+    eprint = "2612.29834",
+    archivePrefix = "arXiv",
+    primaryClass = "hep-ph",
+    month = "12",
+    year = "2026"
+}
 ```
 
 This work: K. Cheung and C.J. Ouseph, *Disentangling interference among ALP operators at the LHC with machine learning*, in preparation.
