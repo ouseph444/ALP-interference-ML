@@ -378,7 +378,7 @@ Only irreducible backgrounds (no fake photons), a 20 % background normalisation 
 
 ## 📚 Citation
 
-Prior work this analysis extends:
+
 
 ```bibtex
 @article{Cheung:2024wve,
